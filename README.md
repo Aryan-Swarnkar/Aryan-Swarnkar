@@ -80,15 +80,47 @@ An ongoing Python project.
 </p>
 
 
-## 🛠️ Technologies & Tools
 
+<h2 align="center">⚡ TECH STACK & ENGINEERING INTERESTS</h2>
 
-
-<h2 align="center">⚡ Tech Stack & Tools</h2>
-
+<h3 align="center">💻 Languages & Development Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,git,github,uv&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,git,github,vscode&theme=dark" />
 </p>
+
+<h3 align="center">🤖 AI, Agentic AI & Deep Learning</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,ai&theme=dark" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AI_Agents-Exploring-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LangChain-Exploring-1C3C3C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LangGraph-Exploring-6A5ACD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RAG-Exploring-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MCP-Exploring-6A5ACD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Tool_Calling-Exploring-1C3C3C?style=for-the-badge"/>
+</p>
+
+<h3 align="center">⚙️ Backend & Infrastructure</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,docker,postgres,redis,nginx,kafka,githubactions&theme=dark" />
+</p>
+
+<h3 align="center">🌐 Networking & System Design</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/TCP%2FIP-0A7E5A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/UDP-0A7E5A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/TLS%2FHTTPS-0A7E5A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/DNS-0A7E5A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Load_Balancing-6A5ACD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/API_Gateway-6A5ACD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Caching-6A5ACD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Microservices-6A5ACD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Horizontal_Scaling-6A5ACD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Reverse_Proxy-6A5ACD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/HLD%20%26%20LLD-6A5ACD?style=for-the-badge"/>
+</p>
+
 
 
 **Engineering Interests**
