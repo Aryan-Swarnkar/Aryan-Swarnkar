@@ -127,19 +127,5 @@ An ongoing Python project.
   ⭐ Thanks for visiting my profile!
 </p>
 
-## 🐉 My Developer Journey
 
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Aryan-Swarnkar/Aryan-Swarnkar/main/dragon-trail.svg"
-    width="100%"
-    alt="Aryan's Dragon Trail"
-  />
-</p>
-
-
-<p align="center">
-  BUILD • SOLVE • SCALE
-</p>
 
