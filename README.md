@@ -1,4 +1,10 @@
-# Hey, I'm Aryan Swarnkar! 👋
+
+<h1 align="center">Hey, I'm Aryan Swarnkar 👋</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=600&lines=Backend+Developer;C%2B%2B+Programmer;Problem+Solver;Building+and+Learning+Every+Day" />
+</p>
+
 
 ### Backend Developer | C++ Programmer | Problem Solver
 
@@ -19,6 +25,15 @@ Currently focused on strengthening my skills in **Data Structures & Algorithms, 
 ---
 
 ## 🚀 Featured Projects
+
+<h2 align="center">⚡ Developer Mode: ON</h2>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
+       width="350"
+       alt="Developer coding animation"/>
+</p>
+
 
 ### 1. CSES Solutions
 [View Repository](https://github.com/Aryan-Swarnkar/CSES-solutions)
@@ -50,12 +65,30 @@ An ongoing Python project.
 
 ---
 
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img height="165"
+       src="https://github-readme-stats.vercel.app/api?username=Aryan-Swarnkar&show_icons=true&theme=chartreuse-dark&hide_border=true"/>
+  <img height="165"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan-Swarnkar&layout=compact&theme=chartreuse-dark&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img width="90%"
+       src="https://streak-stats.demolab.com?user=Aryan-Swarnkar&theme=chartreuse-dark&hide_border=true"/>
+</p>
+
+
 ## 🛠️ Technologies & Tools
 
-**Languages**
-- C++
-- Python
-- JavaScript
+
+<h2 align="center">💻 Languages I Work With</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,js&theme=dark" />
+</p>
+
 
 **Engineering Interests**
 - Data Structures & Algorithms
