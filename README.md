@@ -21,11 +21,15 @@ Here are some ideas to get you started:
 
 ## 🐉 My Developer Journey
 
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Aryan-Swarnkar/Aryan-Swarnkar/main/assets/dragon-trail.svg"
-       width="100%"
-       alt="Aryan's Dragon Trail"/>
+  <img
+    src="https://raw.githubusercontent.com/Aryan-Swarnkar/Aryan-Swarnkar/main/dragon-trail.svg"
+    width="100%"
+    alt="Aryan's Dragon Trail"
+  />
 </p>
+
 
 <p align="center">
   BUILD • SOLVE • SCALE
