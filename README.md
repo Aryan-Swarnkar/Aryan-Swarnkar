@@ -83,10 +83,11 @@ An ongoing Python project.
 ## 🛠️ Technologies & Tools
 
 
-<h2 align="center">💻 Languages I Work With</h2>
+
+<h2 align="center">⚡ Tech Stack & Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,git,github,uv&theme=dark" />
 </p>
 
 
